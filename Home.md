@@ -1,4 +1,5 @@
 `var g = gen();`
+
 `var result = g.next();`
 
 `result.value.then(function(data){`
